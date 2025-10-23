@@ -1,0 +1,641 @@
+{
+  "cetirizine_dichlorhydrate": {
+    "name": "CETIRIZINE DICHLORHYDRATE",
+    "presentations": [
+      "COMPRIME PELLICULE SECABLE 10MG",
+      "COMPRIME PELLICULE 10MG",
+      "SOLUTION BUVABLE EN GOUTTES 10MG/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "ARTIZ",
+      "CETIRIPEX",
+      "CETIRIZINE MYLAN"
+    ]
+  },
+  "dexchlorpheniramine_maleate": {
+    "name": "DEXCHLORPHENIRAMINE MALEATE",
+    "presentations": [
+      "COMPRIME SECABLE 2MG",
+      "SOLUTION BUVABLE 0,5MG/5ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "HISTAGAN",
+      "DEXCHLORPHENIRAMINE AFRO",
+      "DORAMINE"
+    ]
+  },
+  "doxylamine_succinate": {
+    "name": "DOXYLAMINE SUCCINATE",
+    "presentations": [
+      "SIROP 0,125 % 6,25MG/5ML"
+    ],
+    "common_posology": "1 cuillère à café 3 fois par jour",
+    "category": "Médicament",
+    "brand_names": [
+      "DORLAMINE",
+      "SULAMINE"
+    ]
+  },
+  "mequitazine": {
+    "name": "MEQUITAZINE",
+    "presentations": [
+      "COMPRIME SECABLE 5MG",
+      "SIROP 2,5MG/5ML (0,05%)",
+      "COMPRIME SECABLE 10MG",
+      "COMPRIME SECABLE 10 MG"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "MEQUITAZ",
+      "NATAZINE",
+      "PRIMAL"
+    ]
+  },
+  "promethazine_chlorhydrate_exprime_en_promethazine": {
+    "name": "PROMETHAZINE CHLORHYDRATE EXPRIME EN PROMETHAZINE",
+    "presentations": [
+      "SOLUTION INJECTABLE 50MG/02ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "PRANOK"
+    ]
+  },
+  "loratadine": {
+    "name": "LORATADINE",
+    "presentations": [
+      "COMPRIME PELLICULE 10MG",
+      "COMPRIME  10MG",
+      "COMPRIME 10MG",
+      "SIROP 1MG/ML",
+      "SOLUTION BUVABLE 1MG/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "AKARYD",
+      "ALLERTINE",
+      "LORADINE"
+    ]
+  },
+  "fexofenadine_chlorhydrate": {
+    "name": "FEXOFENADINE CHLORHYDRATE",
+    "presentations": [
+      "COMPRIME PELLICULE 120MG",
+      "COMPRIME PELLICULE 180MG",
+      "SUSPENSION BUVABLE 30 MG/5 ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "FASTOFEN 120",
+      "FEXODINE",
+      "FEXOFENADINE BEKER"
+    ]
+  },
+  "rupatadine_s/f_fumarate": {
+    "name": "RUPATADINE S/F FUMARATE",
+    "presentations": [
+      "COMPRIME 10MG"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "ROPAP"
+    ]
+  },
+  "diphenhydramine_chlorhydrate": {
+    "name": "DIPHENHYDRAMINE CHLORHYDRATE",
+    "presentations": [
+      "COMPRIME PELLICULE 50 MG",
+      "COMPRIME SECABLE 50MG"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "FENYDRA",
+      "HUDU"
+    ]
+  },
+  "desloratadine": {
+    "name": "DESLORATADINE",
+    "presentations": [
+      "COMPRIME PELLICULE 5MG",
+      "SIROP 0,5MG/ML",
+      "SIROP 0,5ML/ML",
+      "SOLUTION BUVABLE 0,5ML/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "AIRDITINE",
+      "DARISLOR",
+      "DESDOLE BGL"
+    ]
+  },
+  "desloratidine": {
+    "name": "DESLORATIDINE",
+    "presentations": [
+      "SOLUTION BUVABLE 0,5MG/ML",
+      "SOLUTION BUVABLE 0.5MG/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "DESDOLE BGL",
+      "DESLORINE"
+    ]
+  },
+  "bilastine": {
+    "name": "BILASTINE",
+    "presentations": [
+      "COMPRIME SECABLE 20MG",
+      "COMPRIME ORODISPERSIBLE 10MG"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "BILAXTEN"
+    ]
+  },
+  "cyproheptadine_chlorhydrate_exprime_en_cyproheptadine": {
+    "name": "CYPROHEPTADINE CHLORHYDRATE EXPRIME EN CYPROHEPTADINE",
+    "presentations": [
+      "SIROP 2MG/5ML",
+      "COMPRIME 4MG",
+      "SOLUTION BUVABLE 2MG/5ML"
+    ],
+    "common_posology": "1 cuillère à café 3 fois par jour",
+    "category": "Médicament",
+    "brand_names": [
+      "HEPTAFORT",
+      "PERIACTINE",
+      "PERIAMEX"
+    ]
+  },
+  "cyproheptadine_chlorhydrate_exprime_en_cyprhoptadine": {
+    "name": "CYPROHEPTADINE CHLORHYDRATE EXPRIME EN CYPRHOPTADINE",
+    "presentations": [
+      "SIROP 2MG/5ML"
+    ],
+    "common_posology": "1 cuillère à café 3 fois par jour",
+    "category": "Médicament",
+    "brand_names": [
+      "HEPTAGYL"
+    ]
+  },
+  "levocetirizine_dichlorhydrate": {
+    "name": "LEVOCETIRIZINE DICHLORHYDRATE",
+    "presentations": [
+      "COMPRIME PELLICULE 05 MG",
+      "SOL. BUVABLE 2.5 MG/5 ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "HISTADINE",
+      "LEVOXINE",
+      "LEVORGICA"
+    ]
+  },
+  "ebastine": {
+    "name": "EBASTINE",
+    "presentations": [
+      "COMPRIME ORODISPERSIBLE 10MG"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "EBASTA"
+    ]
+  },
+  "dichlorbydrate_de_levocetirizine": {
+    "name": "DICHLORBYDRATE DE LEVOCETIRIZINE",
+    "presentations": [
+      "SOLUTION BUVABLE 0.5 MG/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "TYRIZAL"
+    ]
+  },
+  "extraits_allergeniques_dermatophagoides_pteronyssinus": {
+    "name": "EXTRAITS ALLERGENIQUES DERMATOPHAGOIDES PTERONYSSINUS",
+    "presentations": [
+      "SUSPENSION INJECTABLE 0,1IR/ML+1IR/ML+10IR/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "ALUSTAL"
+    ]
+  },
+  "extraits_allergeniqus_dermatophagoides_pteronyssinus": {
+    "name": "EXTRAITS ALLERGENIQUS DERMATOPHAGOIDES PTERONYSSINUS",
+    "presentations": [
+      "SUSPENSION INJECTABLE 10IR/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "ALUSTAL"
+    ]
+  },
+  "extraits_allergeniques_melange_de_5_gramines": {
+    "name": "EXTRAITS ALLERGENIQUES MELANGE DE 5 GRAMINES",
+    "presentations": [
+      "SUSPENSION INJECTABLE 0,1IR/ML+1IR/ML+10IR/ML",
+      "SUSPENSION INJECTABLE 10IR/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "ALUSTAL"
+    ]
+  },
+  "extraits_allergeniques_dermartophagoides_pteronyssinus/dermatophagoides_farinea_(50/50)": {
+    "name": "EXTRAITS ALLERGENIQUES DERMARTOPHAGOIDES PTERONYSSINUS/DERMATOPHAGOIDES FARINEA (50/50)",
+    "presentations": [
+      "SOLUTION SUBLINGUALE D'UN MELANGE D'EXTRAITS ALLERGENIQUE POUR IMMUNOTHERAPIE SPECIFIQUE 10+100+300 IR/ML - 300 IR/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "STALORAL"
+    ]
+  },
+  "fentanyl_citrate_exprime_en_fentanyl": {
+    "name": "FENTANYL CITRATE EXPRIME EN FENTANYL",
+    "presentations": [
+      "SOLUTION INJECTABLE 100UG/2ML (0,1MG/2ML) (0,05MG/ML)",
+      "SOLUTION INJECTABLE IV OU PERIDURALE 500UG/10ML (0,5MG/10ML) (0,05MG/ML)",
+      "SOLUTION INJECTABLE 500UG/10ML (0,5MG/10ML) (0,05MG/ML)"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "FENTAGIC",
+      "FENTANYL JANSSEN",
+      "FENTANYL PIRAMAL"
+    ]
+  },
+  "sufentanil_sous_forme_citrate_de_sufentanil": {
+    "name": "SUFENTANIL SOUS FORME CITRATE DE SUFENTANIL",
+    "presentations": [
+      "SOLUTION INJECTABLE IV OU PERIDURALE 250µG/5ML",
+      "SOLUTION INJECTABLE IV OU PERIDURALE 5µG/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "SUFENTA",
+      "SUFENTA FORTE",
+      "SUFENTAGIC"
+    ]
+  },
+  "alfentanyl_chlorhydrate": {
+    "name": "ALFENTANYL CHLORHYDRATE",
+    "presentations": [
+      "SOLUTION INJECTABLE 5MG (0.5MG/ML)"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "RAPIFEN"
+    ]
+  },
+  "chlorhydrate_de_remifentanil": {
+    "name": "CHLORHYDRATE DE REMIFENTANIL",
+    "presentations": [
+      "POUDRE POUR SOL INJ OU POUR PERF IV 2MG/FLACON",
+      "POUDRE POUR SOL INJ OU POUR PERF IV 5MG/FLACON"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "REMIFENTANIL MYLAN"
+    ]
+  },
+  "halothane": {
+    "name": "HALOTHANE",
+    "presentations": [
+      "LIQUIDE POUR INHALATION PAR VAPEUR 100% ( 498 MG/250ML)"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "HALOTHANE BP"
+    ]
+  },
+  "isoflurane": {
+    "name": "ISOFLURANE",
+    "presentations": [
+      "LIQUIDE. P. INHAL. PAR VAPEUR 100ML/100ML - 250ML/250ML",
+      "LIQUIDE. P. INHAL. PAR VAPEUR 100ML/100ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "AERRANE",
+      "FORENE"
+    ]
+  },
+  "ketamine_chlorhydrate_exprime_en_ketamine": {
+    "name": "KETAMINE CHLORHYDRATE EXPRIME EN KETAMINE",
+    "presentations": [
+      "SOLUTION INJECTABLE IV /IM 50MG/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "KETARAZ"
+    ]
+  },
+  "propofol": {
+    "name": "PROPOFOL",
+    "presentations": [
+      "EMULSION INJ. IV ET POUR PERF.IV 1% (OU 10MG/ML) ( OU 200MG/20ML)",
+      "EMULSION IV PERF. 1% (OU 10MG/ML)",
+      "EMULSION INJ IV ET POUR PERFUSION 1%(10MG/ML)"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "PROPOFOL FRESENIUS 1%",
+      "PROVIVE",
+      "PROPOFOL KABI"
+    ]
+  },
+  "thiopental_sodique_et_carbonate_de_sodium_exprime_en_thiopental_sodium": {
+    "name": "THIOPENTAL SODIQUE ET CARBONATE DE SODIUM EXPRIME EN THIOPENTAL SODIUM",
+    "presentations": [
+      "POUDRE POUR SOLUTION INJECTABLE 0,5G",
+      "POUDRE POUR SOLUTION INJECTABLE 1G"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "THIOPENTAL VUAB INJ.PLV.SOL.0,5 G",
+      "THIOPENTAL VUAB INJ.PLV.SOL.1.0 G"
+    ]
+  },
+  "oxygene_medicinal_gazeux": {
+    "name": "OXYGENE MEDICINAL GAZEUX",
+    "presentations": [
+      "GAZ POUR INHALATION PURETE ≥ 99.50%"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "OXYGENE GAZEUX",
+      "OXYGENE MEDICINAL 200 BAR",
+      "OXYGENE MEDICINAL GAZEUX"
+    ]
+  },
+  "protoxyde_d'azote_medicinal": {
+    "name": "PROTOXYDE D'AZOTE MEDICINAL",
+    "presentations": [
+      "GAZ POUR INHALATION GAZ LIQUEFIE SOUS PRESSION ( PURETE ≥ 98% V/V N2O)",
+      "GAZ POUR INHALATION (PURETE>98.00% V/V N20)",
+      "GAZ POUR INHALATION GAZ LIQUEFIE SS UNE PRESSION DE 44 BAR A 15 °C ( PURETE ≥ 98,50% V/V N2O)"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "PROTOXYDE D'AZOTE",
+      "PROTOXYDE D'AZOTE MEDICINAL",
+      "RAYANOX N2O"
+    ]
+  },
+  "oxygene_medicinal_liquide": {
+    "name": "OXYGENE MEDICINAL LIQUIDE",
+    "presentations": [
+      "GAZ POUR INHALATION PURETE ≥ 99.95%",
+      "GAZ POUR INHALATION PURETE ≥ 99.50%",
+      "GAZ POUR INHALATION PURETE ≥ 99.5%"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "OXYGENE MEDICINAL",
+      "OXYGENE MEDICINAL LIQUIDE",
+      "OXYGENE MEDICINAL LIQUIDE LINDE GAS ALGERIE"
+    ]
+  },
+  "sevoflurane": {
+    "name": "SEVOFLURANE",
+    "presentations": [
+      "LIQUIDE POUR INHALATION PAR VAPEUR 100 ML/100 ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "SEVOFLURANE USP",
+      "SEVORANE",
+      "SOJOURN"
+    ]
+  },
+  "etomidate": {
+    "name": "ETOMIDATE",
+    "presentations": [
+      "SOLUTION POUR INJECTABLE 2MG/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "HYPNOMIDATE"
+    ]
+  },
+  "sugammadex_sodique_exprime_en_sugammadex": {
+    "name": "SUGAMMADEX SODIQUE EXPRIME EN SUGAMMADEX",
+    "presentations": [
+      "SOLUTION INJECTABLE IV 100MG/ML (200MG/2ML) (500MG/5ML)"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "BRIDION"
+    ]
+  },
+  "protoxyle_d'azote_/_oxygene_medicinal": {
+    "name": "PROTOXYLE D'AZOTE / OXYGENE MEDICINAL",
+    "presentations": [
+      "GAZ POUR INHALATION 50.00+2.5% V/V N20"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "TITINOX"
+    ]
+  },
+  "bupivacaine_hydrochloride_exprime_en_bupivacaine_hydrochloride_anhydre": {
+    "name": "BUPIVACAINE HYDROCHLORIDE EXPRIME EN BUPIVACAINE HYDROCHLORIDE ANHYDRE",
+    "presentations": [
+      "SOLUTION INJECTABLE  SAUF IV 0,5 % ( 20MG/4ML)"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "BUPIVACAINE RAZES"
+    ]
+  },
+  "lidocaine_chlorhydrate": {
+    "name": "LIDOCAINE CHLORHYDRATE",
+    "presentations": [
+      "SOLUTION INJECTABLE IV 0,01",
+      "SOLUTION INJECTABLE IV, IM ,SC OU PERIDURALE 0,01",
+      "SOLUTION INJECTABLE 0,01"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "LIDOCAINE BIOTHERA",
+      "LIDOCAINE RAZES 1%",
+      "UNICAINE 1%"
+    ]
+  },
+  "lidocaine_chlorhydrate_anhydre": {
+    "name": "LIDOCAINE CHLORHYDRATE ANHYDRE",
+    "presentations": [
+      "SOLUTION INJECTABLE IV 0,02",
+      "SOLUTION INJECTABLE IV, IM ,SC OU PERIDURALE 0,02",
+      "SOLUTION INJECTABLE 0,02"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "LIDOCAINE BIOTHERA",
+      "LIDOCAINE RAZES 2%",
+      "VITACAINE 2%"
+    ]
+  },
+  "lidocaine_chlorhydrate_/_epinephrine": {
+    "name": "LIDOCAINE CHLORHYDRATE / EPINEPHRINE",
+    "presentations": [
+      "SOL INJ A USAGE DENTAIRE 1ML CONTIENT 24.64MG LIDO../ 0.0125MG EPIN"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "EPICAINE"
+    ]
+  },
+  "lidocaïne_chlorhydrate_exprime_en_chlorhydrate_de_lidocaïne_anhydre": {
+    "name": "LIDOCAÏNE CHLORHYDRATE EXPRIME EN CHLORHYDRATE DE LIDOCAÏNE ANHYDRE",
+    "presentations": [
+      "Gel ORAL 2% ( 2G/100G DE GEL)"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "LIDOCAINE LS"
+    ]
+  },
+  "mepivacaine_chlorhydrate_/_adrenaline": {
+    "name": "MEPIVACAINE CHLORHYDRATE / ADRENALINE",
+    "presentations": [
+      "SOL INJ EN CARPULES 0,02"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "MEDICAINE 2% AVEC ADRENALINE 1/100000"
+    ]
+  },
+  "mepivacaine_hydrochloride": {
+    "name": "MEPIVACAINE HYDROCHLORIDE",
+    "presentations": [
+      "SOL.INJ 30MG/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "MEDICAINE 3%",
+      "SCANDINIBSA 3%"
+    ]
+  },
+  "mepivacaine_chlorhydrate": {
+    "name": "MEPIVACAINE CHLORHYDRATE",
+    "presentations": [
+      "SOL.INJ A USAGE DENTAIRE 30MG/ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "SCANDONEST"
+    ]
+  },
+  "lidocaine/prilocaine": {
+    "name": "LIDOCAINE/PRILOCAINE",
+    "presentations": [
+      "CREME 5% (2,5G/100G/2,5G/100G)",
+      "CREME POUR APPLICATION CUTANEE 5% (2,5G/100G/2,5G/100G)"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "BIOMLA",
+      "NEOMLA"
+    ]
+  },
+  "chlorhydrate_d'articaine_/_tratrate_d'adrenaline": {
+    "name": "CHLORHYDRATE D'ARTICAINE / TRATRATE D'ADRENALINE",
+    "presentations": [
+      "SOLUTION INJECTABLE 40MG/0.001MG PAR 1ML",
+      "SOLUTION INJECTABLE 40MG/ML , 0.01MG/ML",
+      "SOLUTION INJECTABLE 4G/1MG/100ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "ARTINIBSA 4% AVEC EPINEPHRINE 1: 100.000",
+      "ORABLOC 1/100000",
+      "SEPTANEST ADRENALINE 1/100 000"
+    ]
+  },
+  "articaline_chlorhydrate_/_epinephrine_bitartrate": {
+    "name": "ARTICALINE CHLORHYDRATE / EPINEPHRINE BITARTRATE",
+    "presentations": [
+      "SOL INJ A USAGE DENTAIRE 1ML CONTIENT 40MG ARTI../0.018MG EPIN"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "ARTIDENT 4%",
+      "TURBOCAINE"
+    ]
+  },
+  "vecuronium_bromure": {
+    "name": "VECURONIUM BROMURE",
+    "presentations": [
+      "LYOPH. ET SOLV. SOL. INJ. IV 4MG/FL. DE LYOPH.",
+      "LYOPH. ET SOLV. P. SOL. INJ. IV 4MG/FL. DE LYOPH."
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "NEOVEC",
+      "VECURON"
+    ]
+  },
+  "atracurium_besylate": {
+    "name": "ATRACURIUM BESYLATE",
+    "presentations": [
+      "SOLUTION INJECTABLE IV 10MG/ML (50MG/5ML)",
+      "SOL POUR INJ INTRAVEINEUE POUR PERF 50MG/5ML"
+    ],
+    "common_posology": "Selon prescription médicale",
+    "category": "Médicament",
+    "brand_names": [
+      "ATACURE",
+      "RETALEX"
+    ]
+  }
+}
